@@ -1,6 +1,27 @@
 {
-  "extraKnownMarketplaces": {
-    "taste-skill": { "source": { "source": "github", "repo": "Leonxlnx/taste-skill" } }
+  "enabledPlugins": {
+    "taste-skill@taste-skill": true,
+    "claude-code-setup@claude-plugins-official": true,
+    "21st@21st-dev": true
   },
-  "enabledPlugins": { "taste-skill@taste-skill": true }
+  "extraKnownMarketplaces": {
+    "taste-skill": {
+      "source": {
+        "source": "github",
+        "repo": "Leonxlnx/taste-skill"
+      }
+    },
+    "claude-plugins-official": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-plugins-official"
+      }
+    },
+    "21st-dev": {
+      "source": {
+        "source": "github",
+        "repo": "21st-dev/magic-mcp"
+      }
+    }
+  }
 }
