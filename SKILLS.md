@@ -2,6 +2,25 @@
 
 Mis à jour : 2026-12-27. Page tenue par Claude : chaque nouveau skill donné y est ajouté sans demander.
 
+## Quel skill à quel moment
+Pour chaque site, Claude propose à chaque étape le ou les skills utiles, avec la raison en une ligne.
+
+| Étape | À proposer | Seulement si |
+|---|---|---|
+| 1. Brief | Nouveau site | |
+| 2. Inspiration et structure | `/ui-research`, 21st | 21st : compte connecté |
+| 3. Direction visuelle et page d'accueil | Taste ; `/prototype` pour comparer des versions | Site neuf ou refonte |
+| 3 bis. Site existant à améliorer | `/impeccable audit` | À la place de Taste |
+| 4. Textes | Taste Copywriting, puis Humanizer | |
+| 5. Formulaires, tableaux, réservation | UI/UX Behaves | Le site en contient |
+| 6. Animations | `/emil-design-eng` ; `/choreograph` si plusieurs éléments bougent | Une animation est utile |
+| 7. Mobile | `/mobile-native` | |
+| 8. Finitions | `/impeccable polish` | |
+| 9. Tests avant mise en ligne | Playwright, `/break-ui`, `/fix-layout-shift` | |
+| 10. Fin | Ranger session | |
+
+Un seul skill mène la direction visuelle : Taste ou Impeccable, pas les deux.
+
 ## Design de sites
 | Skill | Sert à | Comment l'appeler | Ajouté le | Source |
 |---|---|---|---|---|
