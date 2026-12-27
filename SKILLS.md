@@ -11,6 +11,7 @@ Pour chaque site, Claude propose à chaque étape le ou les skills utiles, avec 
 | 2. Inspiration et structure | `/ui-research`, 21st | 21st : compte connecté |
 | 3. Direction visuelle et page d'accueil | Taste ; `/prototype` pour comparer des versions | Site neuf ou refonte |
 | 3 bis. Site existant à améliorer | `/impeccable audit` | À la place de Taste |
+| 3 ter. Enlever l'aspect « fait par IA » | `/unslop` | Page existante trop générique |
 | 4. Textes | Taste Copywriting, puis Humanizer | |
 | 5. Formulaires, tableaux, réservation | UI/UX Behaves | Le site en contient |
 | 6. Animations | `/emil-design-eng` ; `/choreograph` si plusieurs éléments bougent | Une animation est utile |
@@ -19,7 +20,7 @@ Pour chaque site, Claude propose à chaque étape le ou les skills utiles, avec 
 | 9. Tests avant mise en ligne | Playwright, `/break-ui`, `/fix-layout-shift` | |
 | 10. Fin | Ranger session | |
 
-Un seul skill mène la direction visuelle : Taste ou Impeccable, pas les deux.
+Un seul skill mène la direction visuelle : Taste, Impeccable ou Unslop, jamais deux à la fois.
 
 ## Design de sites
 | Skill | Sert à | Comment l'appeler | Ajouté le | Source |
@@ -27,6 +28,7 @@ Un seul skill mène la direction visuelle : Taste ou Impeccable, pas les deux.
 | Taste | Direction visuelle et création de pages originales | « avec Taste » (`design-taste-frontend`) | 2026-12-27 | github.com/Leonxlnx/taste-skill |
 | Taste Copywriting | Textes de site simples et clairs | `taste-copywriting` | 2026-12-27 | même dépôt |
 | Impeccable | Audit, mise en page, typographie, finitions | `/impeccable audit`, `/impeccable polish` | 2026-12-27 | github.com/pbakaus/impeccable |
+| Unslop | Enlever l'aspect « fait par IA » d'une page | `/unslop` ; installé sur le Mac seulement, pas dans ce dépôt | 2026-12-27 | github.com/heydamir/unslop |
 | 21st | Trouver des sections et composants, vérifier une interface | « trouve … sur 21st » ; compte à connecter | 2026-12-27 | github.com/21st-dev/magic-mcp |
 | 21st Design Sync, Registry, Video | Publier un thème ou un composant, faire une vidéo | compte à connecter | 2026-12-27 | même dépôt |
 | Frontend Design | Design d'interface qui évite l'aspect générique | `/frontend-design` | avant le 2026-12-27 | compte Claude |
